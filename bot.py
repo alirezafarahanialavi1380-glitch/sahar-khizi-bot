@@ -2,7 +2,7 @@ from telegram import Update
 from telegram.ext import ApplicationBuilder, CommandHandler, ContextTypes
 import datetime
 
-TOKEN = "TOKEN_BOT_FATHER"
+TOKEN = "1990386979:AAGk1ZgNmxGuKjrsFjwsREP0--160rbAHPE"
 
 START_HOUR = 5
 END_HOUR = 6
